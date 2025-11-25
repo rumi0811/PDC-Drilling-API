@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PDCDrillingAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ceceea0fe028bd668ceb5523ee7c1763a604997d")]
 [assembly: System.Reflection.AssemblyProductAttribute("PDCDrillingAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PDCDrillingAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

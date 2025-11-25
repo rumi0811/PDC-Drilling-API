@@ -168,3 +168,4 @@ C:\Users\Sekar Puspita Arum\PDCDrillingSystem\PDCDrillingAPI\obj\Debug\net10.0\r
 C:\Users\Sekar Puspita Arum\PDCDrillingSystem\PDCDrillingAPI\obj\Debug\net10.0\PDCDrillingAPI.pdb
 C:\Users\Sekar Puspita Arum\PDCDrillingSystem\PDCDrillingAPI\obj\Debug\net10.0\PDCDrillingAPI.genruntimeconfig.cache
 C:\Users\Sekar Puspita Arum\PDCDrillingSystem\PDCDrillingAPI\obj\Debug\net10.0\ref\PDCDrillingAPI.dll
+C:\Users\Sekar Puspita Arum\PDCDrillingSystem\PDCDrillingAPI\obj\Debug\net10.0\PDCDrillingAPI.sourcelink.json
